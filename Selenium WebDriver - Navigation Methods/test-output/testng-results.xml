@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-09T10:05:18 IST" name="Default suite" finished-at="2026-06-09T10:05:37 IST" duration-ms="19731">
+    <groups>
+    </groups>
+    <test started-at="2026-06-09T10:05:18 IST" name="Default test" finished-at="2026-06-09T10:05:37 IST" duration-ms="19731">
+      <class name="com.NavigationMethods.Demo.NavigationMethods">
+        <test-method signature="NavigateDemo()[pri:0, instance:com.NavigationMethods.Demo.NavigationMethods@2b71e916]" started-at="2026-06-09T10:05:18 IST" name="NavigateDemo" finished-at="2026-06-09T10:05:22 IST" duration-ms="4056" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- NavigateDemo -->
+        <test-method signature="NavigateBackDemo()[pri:1, instance:com.NavigationMethods.Demo.NavigationMethods@2b71e916]" started-at="2026-06-09T10:05:22 IST" name="NavigateBackDemo" finished-at="2026-06-09T10:05:27 IST" duration-ms="5176" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- NavigateBackDemo -->
+        <test-method signature="RefreshMethod()[pri:2, instance:com.NavigationMethods.Demo.NavigationMethods@2b71e916]" started-at="2026-06-09T10:05:27 IST" name="RefreshMethod" finished-at="2026-06-09T10:05:30 IST" duration-ms="3223" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RefreshMethod -->
+        <test-method signature="NavigateForword()[pri:3, instance:com.NavigationMethods.Demo.NavigationMethods@2b71e916]" started-at="2026-06-09T10:05:30 IST" name="NavigateForword" finished-at="2026-06-09T10:05:37 IST" duration-ms="7211" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- NavigateForword -->
+      </class> <!-- com.NavigationMethods.Demo.NavigationMethods -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring accessors="true" comment="Delete 4 elements from project &apos;MultipleBroserParallel in Selenium&apos;&#x0D;&#x0A;- Original project: &apos;MultipleBroserParallel in Selenium&apos;&#x0D;&#x0A;- Original elements:&#x0D;&#x0A;     ChromeBrowser&#x0D;&#x0A;     EdgeBrowser&#x0D;&#x0A;     FirefoxDriver&#x0D;&#x0A;     SeleniumJars" description="Delete elements" element1="FirefoxDriver" element2="ChromeBrowser" element3="EdgeBrowser" element4="SeleniumJars" elements="0" flags="589830" id="org.eclipse.jdt.ui.delete" resources="4" stamp="1781175190600" subPackages="false" version="1.0"/>
+</session>

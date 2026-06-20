@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring accessors="true" comment="Delete 3 elements from project &apos;TestNG Using Multiple Browsers&apos;&#x0D;&#x0A;- Original project: &apos;TestNG Using Multiple Browsers&apos;&#x0D;&#x0A;- Original elements:&#x0D;&#x0A;     Chrome Driver Jars&#x0D;&#x0A;     Edge Browser Jars&#x0D;&#x0A;     Firefox Driver Jars" description="Delete elements" element1="Edge Browser Jars" element2="Chrome Driver Jars" element3="Firefox Driver Jars" elements="0" flags="589830" id="org.eclipse.jdt.ui.delete" resources="3" stamp="1781097475572" subPackages="false" version="1.0"/>
+</session>
